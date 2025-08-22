@@ -1,0 +1,9 @@
+-------------------------------------------------------------------------------
+Test set: testRunner.TestRun
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 22.43 s <<< FAILURE! -- in testRunner.TestRun
+Examples.Example #1.2 -- Time elapsed: 3.330 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at stepDefinitions.Steps.page_title_should_be(Steps.java:45)
+	at ✽.Page Title should be "Dashboard / nopCommerce administration"(classpath:features/Login.feature:18)
+

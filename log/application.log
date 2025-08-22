@@ -1,0 +1,141 @@
+2025-08-22 12:08:56,833 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 12:08:56,870 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 12:08:57,659 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 12:08:57,954 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 12:09:19,809 [main] INFO nopComemrce - *********Adding new customer*********
+2025-08-22 12:09:28,553 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 12:09:28,555 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 12:09:29,370 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 12:09:29,606 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 12:09:40,429 [main] INFO nopComemrce - *********Searching Customer by email id*********
+2025-08-22 12:09:44,791 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 12:09:44,797 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 12:09:45,606 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 12:09:45,804 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 12:09:56,700 [main] INFO nopComemrce - *********Searching Customer By Name*********
+2025-08-22 12:10:00,123 [main] INFO nopComemrce - *********Closing Browser*********
+2025-08-22 12:15:58,631 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 12:15:58,659 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 12:15:59,260 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 12:15:59,615 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 12:16:11,213 [main] INFO nopComemrce - *********Adding new customer*********
+2025-08-22 12:16:19,933 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 12:16:19,935 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 12:16:20,742 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 12:16:21,098 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 12:16:33,011 [main] INFO nopComemrce - *********Searching Customer by email id*********
+2025-08-22 12:16:37,231 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 12:16:37,234 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 12:16:39,035 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 12:16:39,313 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 12:16:51,441 [main] INFO nopComemrce - *********Searching Customer By Name*********
+2025-08-22 12:16:54,750 [main] INFO nopComemrce - *********Closing Browser*********
+2025-08-22 12:16:55,924 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 12:16:55,934 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 12:16:56,638 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 12:16:56,853 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 12:16:59,490 [main] INFO nopComemrce - *********Login Failed*********
+2025-08-22 12:17:02,523 [main] INFO nopComemrce - *********Login Failed*********
+2025-08-22 12:17:02,532 [main] INFO nopComemrce - *********Closing Browser*********
+2025-08-22 12:17:03,727 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 12:17:03,728 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 12:17:04,470 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 12:17:04,714 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 12:17:07,950 [main] INFO nopComemrce - *********Login Failed*********
+2025-08-22 12:17:10,168 [main] INFO nopComemrce - *********Login Failed*********
+2025-08-22 12:17:10,170 [main] INFO nopComemrce - *********Closing Browser*********
+2025-08-22 12:17:11,467 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 12:17:11,469 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 12:17:13,180 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 12:17:13,411 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 12:17:15,953 [main] INFO nopComemrce - *********Login Passed*********
+2025-08-22 12:26:44,126 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 12:26:44,168 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 12:26:44,960 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 12:26:45,175 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 12:26:56,777 [main] INFO nopComemrce - *********Adding new customer*********
+2025-08-22 12:27:03,432 [main] INFO nopComemrce - *********Saving Customer Data*********
+2025-08-22 12:27:06,500 [main] INFO nopComemrce - *********Closing Browser*********
+2025-08-22 12:27:07,608 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 12:27:07,613 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 12:27:08,362 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 12:27:08,645 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 12:27:20,883 [main] INFO nopComemrce - *********Searching Customer by email id*********
+2025-08-22 12:27:24,158 [main] INFO nopComemrce - *********Closing Browser*********
+2025-08-22 12:27:25,202 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 12:27:25,203 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 12:27:25,883 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 12:27:26,237 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 12:27:38,125 [main] INFO nopComemrce - *********Searching Customer By Name*********
+2025-08-22 12:27:41,405 [main] INFO nopComemrce - *********Closing Browser*********
+2025-08-22 12:27:42,640 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 12:27:42,644 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 12:27:44,280 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 12:27:44,532 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 12:27:47,865 [main] INFO nopComemrce - *********Login Passed*********
+2025-08-22 12:27:50,040 [main] INFO nopComemrce - *********Login Passed*********
+2025-08-22 12:27:50,044 [main] INFO nopComemrce - *********Closing Browser*********
+2025-08-22 12:27:51,205 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 12:27:51,206 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 12:27:52,123 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 12:27:52,397 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 12:27:55,905 [main] INFO nopComemrce - *********Login Passed*********
+2025-08-22 12:27:58,142 [main] INFO nopComemrce - *********Login Passed*********
+2025-08-22 12:27:58,153 [main] INFO nopComemrce - *********Closing Browser*********
+2025-08-22 12:27:59,193 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 12:27:59,197 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 12:28:00,021 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 12:28:00,281 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 12:28:02,789 [main] INFO nopComemrce - *********Login Failed*********
+2025-08-22 13:11:51,618 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 13:11:51,655 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 13:11:54,407 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 13:11:54,763 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 13:12:07,808 [main] INFO nopComemrce - *********Adding new customer*********
+2025-08-22 13:12:14,898 [main] INFO nopComemrce - *********Saving Customer Data*********
+2025-08-22 13:12:17,787 [main] INFO nopComemrce - *********Closing Browser*********
+2025-08-22 13:12:19,101 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 13:12:19,104 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 13:12:21,007 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 13:12:21,306 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 13:12:32,020 [main] INFO nopComemrce - *********Searching Customer by email id*********
+2025-08-22 13:12:35,260 [main] INFO nopComemrce - *********Closing Browser*********
+2025-08-22 13:12:36,603 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 13:12:36,605 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 13:12:38,392 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 13:12:38,737 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 13:12:50,818 [main] INFO nopComemrce - *********Searching Customer By Name*********
+2025-08-22 13:12:54,108 [main] INFO nopComemrce - *********Closing Browser*********
+2025-08-22 13:12:55,277 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 13:12:55,283 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 13:12:57,120 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 13:12:57,484 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 13:13:00,939 [main] INFO nopComemrce - *********Login Passed*********
+2025-08-22 13:13:03,218 [main] INFO nopComemrce - *********Login Passed*********
+2025-08-22 13:13:03,221 [main] INFO nopComemrce - *********Closing Browser*********
+2025-08-22 13:13:04,701 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 13:13:04,703 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 13:13:06,602 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 13:13:06,957 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 13:13:10,426 [main] INFO nopComemrce - *********Login Passed*********
+2025-08-22 13:13:12,737 [main] INFO nopComemrce - *********Login Passed*********
+2025-08-22 13:13:12,746 [main] INFO nopComemrce - *********Closing Browser*********
+2025-08-22 13:13:14,260 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 13:13:14,270 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 13:13:15,158 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 13:13:15,506 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 13:13:18,018 [main] INFO nopComemrce - *********Login Failed*********
+2025-08-22 13:32:06,586 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 13:32:06,636 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 13:32:08,397 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 13:32:08,713 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 13:32:22,594 [main] INFO nopComemrce - *********Adding new customer*********
+2025-08-22 13:32:29,271 [main] INFO nopComemrce - *********Saving Customer Data*********
+2025-08-22 13:32:32,071 [main] INFO nopComemrce - *********Closing Browser*********
+2025-08-22 13:32:33,396 [main] INFO nopComemrce - *********Launching Browser*********
+2025-08-22 13:32:33,399 [main] INFO nopComemrce - *********Opening URL*********
+2025-08-22 13:32:35,411 [main] INFO nopComemrce - *********Providing login details*********
+2025-08-22 13:32:35,731 [main] INFO nopComemrce - *********Started login process*********
+2025-08-22 13:32:39,130 [main] INFO nopComemrce - *********Login Passed*********
+2025-08-22 13:32:41,464 [main] INFO nopComemrce - *********Login Passed*********
+2025-08-22 13:32:41,469 [main] INFO nopComemrce - *********Closing Browser*********
