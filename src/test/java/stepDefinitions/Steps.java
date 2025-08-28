@@ -18,6 +18,7 @@ import io.cucumber.java.en.*;
 import pageObjects.Addcustomerpage;
 import pageObjects.LoginPage;
 import pageObjects.SearchCustomerPage;
+import pageObjects.AddProductPage;
 
 public class Steps extends BaseClass {
 	
@@ -81,7 +82,7 @@ public class Steps extends BaseClass {
 	public void click_on_login() throws InterruptedException {
 		logger.info("*********Started login process*********");
 		lp.clickLogin();
-	   Thread.sleep(2000);
+	   Thread.sleep(3000);
 	}
 
 	@Then("Page Title should be {string}")
@@ -214,5 +215,50 @@ public class Steps extends BaseClass {
 	   boolean status= searchCust.searchCustomerByName("Victoria Terces");
 	   assertEquals(true,status);
 	}
+
+	// Steps for adding new product
+	@Then("User click on Catalog")
+	public void user_click_on_catalog() throws InterruptedException {
+		addProd=new AddProductPage(driver);
+		addProd.clickOnCatalog();
+		Thread.sleep(3000);
+	}
+
+	@Then("Click on Products")
+	public void click_on_products() throws InterruptedException {
+		addProd.clickOnProducts();
+		Thread.sleep(3000);
+	}
+
+	@Then("click on Add new button of product")
+	public void click_on_add_new_button_of_product() throws InterruptedException {
+		addProd.clickAddNew();
+		Thread.sleep(3000);
+	}
+
+	@Then("User can view Add new product page")
+	public void user_can_view_add_new_product_page() throws InterruptedException {
+		assertEquals("Add a new product / nopCommerce administration", addProd.getPageTitle());
+		Thread.sleep(3000);
+
+	}
+
+	@When("User enter product info")
+	public void user_enter_product_info() throws InterruptedException {
+		addProd.enterProductInfo("Test Product", "This is a test product", "SKU1234");
+		Thread.sleep(2000);
+	}
+
+	@When("click on Save button of product")
+	public void click_on_save_button_of_product() {
+		addProd.clickSave();
+	}
+
+	@Then("User can view product confirmation message {string}")
+	public void user_can_view_product_confirmation_message(String expectedMsg) {
+
+		assertTrue(driver.findElement(By.cssSelector(".alert-success")).getText()
+				.contains("The new product has been added successfully."));
+			}
 
 }

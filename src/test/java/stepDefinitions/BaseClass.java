@@ -6,6 +6,7 @@ import org.apache.commons.text.RandomStringGenerator;
 import org.openqa.selenium.WebDriver;
 import org.apache.log4j.Logger;
 
+import pageObjects.AddProductPage;
 import pageObjects.Addcustomerpage;
 import pageObjects.LoginPage;
 import pageObjects.SearchCustomerPage;
@@ -15,6 +16,8 @@ public class BaseClass {
 	public LoginPage lp;
 	public Addcustomerpage addCust;
 	public SearchCustomerPage searchCust;
+
+	public AddProductPage addProd;
 	public static Logger logger;
 	public static Properties configProp;
 	

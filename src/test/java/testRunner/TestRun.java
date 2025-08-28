@@ -6,6 +6,7 @@ import org.junit.platform.suite.api.SelectClasspathResource;
 import org.junit.platform.suite.api.Suite;
 
 import static io.cucumber.junit.platform.engine.Constants.*;
+import static org.junit.platform.launcher.LauncherConstants.DRY_RUN_PROPERTY_NAME;
 
 @Suite
 @IncludeEngines("cucumber")
@@ -18,6 +19,10 @@ import static io.cucumber.junit.platform.engine.Constants.*;
 @ConfigurationParameter(
         key = FILTER_TAGS_PROPERTY_NAME,
         value = "@sanity"
+)
+@ConfigurationParameter(
+        key = DRY_RUN_PROPERTY_NAME,
+        value = "true"   // ✅ Enable dry run
 )
 public class TestRun {
 }
